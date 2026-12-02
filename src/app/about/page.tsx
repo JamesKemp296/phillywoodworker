@@ -4,7 +4,7 @@ import { site } from "@/content/site";
 import { pageMetadata } from "@/lib/metadata";
 
 const portraitAlt =
-  "Leaning in to look closely at a black Windsor settee in a gallery, beside a rush-seat armchair and colonial portraits";
+  "Planing a board at the bench in the basement shop, with Disston posters on the wall";
 
 export const metadata = pageMetadata({
   title: "About",
@@ -16,7 +16,7 @@ export const metadata = pageMetadata({
 export default function AboutPage() {
   return (
     <section className="mx-auto grid max-w-7xl gap-12 px-6 pb-24 pt-16 sm:pt-20 lg:grid-cols-2 lg:gap-20 lg:px-10">
-      <div className="relative aspect-4/5 overflow-hidden bg-line lg:sticky lg:top-28 lg:self-start">
+      <div className="relative aspect-3/4 overflow-hidden bg-line lg:sticky lg:top-28 lg:self-start">
         <Image
           src={portrait}
           alt={portraitAlt}
@@ -24,7 +24,7 @@ export default function AboutPage() {
           placeholder="blur"
           loading="eager"
           sizes="(min-width: 1024px) 50vw, 100vw"
-          className="object-cover"
+          className="origin-bottom scale-110 object-cover object-bottom"
         />
       </div>
 
