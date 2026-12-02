@@ -6,7 +6,7 @@ export type NavItem = {
 
 export const site = {
   name: 'Philly Woodworker',
-  tagline: 'Handmade chairs and furniture in Philadelphia',
+  tagline: 'Furniture and chairs made in Philadelphia',
   description:
     'Chairs, tables, and casework built by hand in Philadelphia. A portfolio and gallery of furniture made with traditional joinery and natural finishes.',
   url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://phillywoodworker.com',

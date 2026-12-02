@@ -466,6 +466,7 @@ export const pieces: Piece[] = [
       {
         src: irishPainted,
         alt: 'The chair just painted green, standing on newspaper in the shop',
+        category: 'process',
       },
       {
         src: irishSeatGlue,
@@ -1136,9 +1137,29 @@ export const pieces: Piece[] = [
   },
 ]
 
-export const portfolioPieces = pieces.filter((piece) => piece.inPortfolio)
+const portfolioOrder = [
+  'hobbit-chair',
+  'cherry-shaker-side-table',
+  'irish-peasant-chair',
+  'shaker-shelf',
+  'frankenstein-bench',
+  'shaker-tape-stool',
+  'irish-american-chair',
+  'hearth-stool',
+]
 
-export const featuredPieces = portfolioPieces.filter((piece) => piece.featured)
+export const portfolioPieces = pieces
+  .filter((piece) => piece.inPortfolio)
+  .slice()
+  .sort((a, b) => {
+    const rank = (slug: string) => {
+      const index = portfolioOrder.indexOf(slug)
+      return index === -1 ? portfolioOrder.length : index
+    }
+    return rank(a.slug) - rank(b.slug)
+  })
+
+export const featuredPieces = pieces.filter((piece) => piece.inPortfolio && piece.featured)
 
 export function getPiece(slug: string) {
   return portfolioPieces.find((piece) => piece.slug === slug)
