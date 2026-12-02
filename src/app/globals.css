@@ -5,7 +5,7 @@
   --color-ink: #1c1917;
   --color-muted: #78716c;
   --color-line: #e7e2db;
-  --color-wood: #8b5a2b;
+  --color-wood: #66683f;
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
 }
 
@@ -17,3 +17,4 @@ body {
   background: var(--color-paper);
   color: var(--color-ink);
 }
+
