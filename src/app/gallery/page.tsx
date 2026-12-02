@@ -1,16 +1,16 @@
-import { GalleryGrid } from "@/components/GalleryGrid";
-import { PageHeader } from "@/components/PageHeader";
-import { galleryImages } from "@/content/pieces";
-import { pageMetadata } from "@/lib/metadata";
+import { GalleryGrid } from '@/components/GalleryGrid'
+import { PageHeader } from '@/components/PageHeader'
+import { galleryImages } from '@/content/pieces'
+import { pageMetadata } from '@/lib/metadata'
 
 const intro =
-  "Every photo from the shop: finished furniture, details, and work in progress. Click any image to view it full size.";
+  'Every photo from the shop: finished furniture, details, and work in progress. Click any image to view it full size.'
 
 export const metadata = pageMetadata({
-  title: "Gallery",
+  title: 'Gallery',
   description: intro,
-  path: "/gallery",
-});
+  path: '/gallery',
+})
 
 export default function GalleryPage() {
   return (
@@ -20,5 +20,5 @@ export default function GalleryPage() {
         <GalleryGrid images={galleryImages} />
       </section>
     </>
-  );
+  )
 }
