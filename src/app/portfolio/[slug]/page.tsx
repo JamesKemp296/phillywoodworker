@@ -40,7 +40,9 @@ export default function PiecePage({ params }: PageProps<"/portfolio/[slug]">) {
   );
 }
 
-async function PieceContent({ params }: PageProps<"/portfolio/[slug]">) {
+async function PieceContent({
+  params,
+}: Pick<PageProps<"/portfolio/[slug]">, "params">) {
   const { slug } = await params;
   const piece = getPiece(slug);
   if (!piece) notFound();
