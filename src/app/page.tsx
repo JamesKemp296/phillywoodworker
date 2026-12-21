@@ -73,7 +73,7 @@ export default function HomePage() {
                   href={image.inPortfolio ? `/portfolio/${image.pieceSlug}` : "/gallery"}
                   className="group block"
                 >
-                  <div className="relative aspect-square overflow-hidden bg-forest-deep">
+                  <div className="relative aspect-square overflow-hidden rounded bg-forest-deep">
                     <Image
                       src={image.src}
                       alt={image.alt}

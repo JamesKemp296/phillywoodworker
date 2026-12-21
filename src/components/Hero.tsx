@@ -19,7 +19,7 @@ export function Hero() {
         />
         <Link
           href="/portfolio/irish-peasant-chair"
-          className="absolute bottom-4 left-4 bg-paper/95 px-3 py-1.5 font-mono text-xs text-ink transition-colors hover:bg-ochre"
+          className="absolute bottom-4 left-4 rounded bg-paper/95 px-3 py-1.5 font-mono text-xs text-ink transition-colors hover:bg-ochre"
         >
           Irish peasant chair &amp; spindle bench
         </Link>
@@ -43,7 +43,7 @@ export function Hero() {
         <div className="flex flex-wrap items-center gap-6">
           <Link
             href="/portfolio"
-            className="inline-block bg-clay px-6 py-3 text-sm font-medium text-paper transition-colors hover:bg-ochre hover:text-ink"
+            className="inline-block rounded bg-clay px-6 py-3 text-sm font-medium text-paper transition-colors hover:bg-ochre hover:text-ink"
           >
             See the work
           </Link>

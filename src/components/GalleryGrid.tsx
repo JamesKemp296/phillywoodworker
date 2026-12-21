@@ -43,10 +43,10 @@ export function GalleryGrid({ images }: { images: GalleryImage[] }) {
               type="button"
               aria-pressed={active}
               onClick={() => setFilter(key)}
-              className={`border px-3 py-1.5 font-mono text-xs transition-colors ${
+              className={`rounded px-3 py-1.5 font-mono text-xs transition-colors ${
                 active
-                  ? "border-forest bg-forest text-paper"
-                  : "border-line bg-paper text-muted hover:border-forest hover:text-forest"
+                  ? "bg-forest text-paper"
+                  : "bg-sage-light text-forest hover:bg-forest hover:text-paper"
               }`}
             >
               {key === "all" ? "All" : categories[key]}
@@ -61,7 +61,7 @@ export function GalleryGrid({ images }: { images: GalleryImage[] }) {
             <button
               type="button"
               onClick={() => setIndex(i)}
-              className="group relative block w-full cursor-zoom-in overflow-hidden bg-sage-light"
+              className="group relative block w-full cursor-zoom-in overflow-hidden rounded bg-sage-light"
             >
               <Image
                 src={image.src}
@@ -70,7 +70,7 @@ export function GalleryGrid({ images }: { images: GalleryImage[] }) {
                 sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
                 className="h-auto w-full transition duration-500 ease-out group-hover:scale-[1.02]"
               />
-              <span className="pointer-events-none absolute bottom-3 left-3 bg-forest/90 px-2.5 py-1 text-left font-mono text-xs text-paper opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100">
+              <span className="pointer-events-none absolute bottom-3 left-3 rounded bg-forest/90 px-2.5 py-1 text-left font-mono text-xs text-paper opacity-0 transition-opacity group-hover:opacity-100 group-focus-visible:opacity-100">
                 {image.pieceTitle}
               </span>
             </button>

@@ -8,7 +8,7 @@ export function PieceCard({ piece, sizes }: { piece: Piece; sizes: string }) {
 
   return (
     <Link href={`/portfolio/${piece.slug}`} className="group block">
-      <div className="relative aspect-4/5 overflow-hidden bg-sage-light">
+      <div className="relative aspect-4/5 overflow-hidden rounded bg-sage-light">
         <Image
           src={cover.src}
           alt={cover.alt}
@@ -18,7 +18,7 @@ export function PieceCard({ piece, sizes }: { piece: Piece; sizes: string }) {
           className="object-cover transition duration-500 ease-out group-hover:scale-[1.03]"
         />
         {date && (
-          <span className="absolute top-3 left-3 bg-paper/95 px-2 py-1 font-mono text-[11px] text-ink transition-colors group-hover:bg-ochre">
+          <span className="absolute top-3 left-3 rounded bg-paper/95 px-2 py-1 font-mono text-[11px] text-ink transition-colors group-hover:bg-clay group-hover:text-paper">
             {date}
           </span>
         )}

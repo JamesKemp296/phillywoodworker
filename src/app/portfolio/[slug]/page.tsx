@@ -71,7 +71,7 @@ async function PieceContent({
             loading="eager"
             fetchPriority="high"
             sizes="(min-width: 1024px) 60vw, 100vw"
-            className="h-auto w-full"
+            className="h-auto w-full rounded"
           />
         </div>
 
@@ -111,7 +111,7 @@ function PieceFallback() {
       className="mt-8 grid gap-12 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]"
       aria-hidden="true"
     >
-      <div className="aspect-3/4 animate-pulse bg-sage-light" />
+      <div className="aspect-3/4 animate-pulse rounded bg-sage-light" />
       <div className="space-y-4 pt-2">
         <div className="h-10 w-2/3 animate-pulse bg-sage-light" />
         <div className="h-5 w-full animate-pulse bg-sage-light" />

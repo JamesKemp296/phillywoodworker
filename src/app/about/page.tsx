@@ -17,7 +17,7 @@ export const metadata = pageMetadata({
 export default function AboutPage() {
   return (
     <section className="mx-auto grid max-w-7xl gap-12 px-6 pb-24 pt-16 sm:pt-20 lg:grid-cols-2 lg:gap-20 lg:px-10">
-      <div className="relative aspect-3/4 overflow-hidden bg-sage-light lg:sticky lg:top-28 lg:self-start">
+      <div className="relative aspect-3/4 overflow-hidden rounded bg-sage-light lg:sticky lg:top-28 lg:self-start">
         <Image
           src={portrait}
           alt={portraitAlt}

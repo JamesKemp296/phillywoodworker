@@ -10,7 +10,7 @@ export function CutList({
   className?: string;
 }) {
   return (
-    <div className={`border-t-4 border-forest bg-sage-light/70 px-5 py-4 font-mono text-sm ${className}`}>
+    <div className={`overflow-hidden rounded border-t-4 border-forest bg-sage-light/70 px-5 py-4 font-mono text-sm ${className}`}>
       {title && <p className="mb-3 text-xs text-muted">{title}</p>}
       <dl className="space-y-2.5">
         {items.map(([label, value]) => (

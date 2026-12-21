@@ -29,7 +29,7 @@ export function PieceGallery({ images, title }: { images: PieceImage[]; title: s
             <button
               type="button"
               onClick={() => setIndex(i)}
-              className="group block w-full cursor-zoom-in overflow-hidden bg-sage-light"
+              className="group block w-full cursor-zoom-in overflow-hidden rounded bg-sage-light"
             >
               <Image
                 src={image.src}
