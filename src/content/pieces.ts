@@ -206,7 +206,7 @@ export const pieces: Piece[] = [
     featured: true,
     inPortfolio: true,
     summary:
-      'A cherry side table with one drawer, an open shelf, and arched feet.',
+      'Cherry side table with a walnut pull and a half-blind dovetailed drawer.',
     description: [
       'Cherry side table with a walnut handle and a half blind dovetailed drawer.',
       'This was my first time doing a drawer and my first time doing half blinds. The glue up for the main body was a bit askew which threw off the drawer. I had to plane the drawer askew to match but it came out fine.',
@@ -321,7 +321,7 @@ export const pieces: Piece[] = [
     featured: true,
     inPortfolio: true,
     summary:
-      'A yellow spindle bench with arms, a plank seat, and splayed legs.',
+      'Yellow spindle bench from cheap lumber and shop scraps. It lives outside.',
     description: [
       'Douglas fir seat, white oak legs, cherry arms, and red oak dowels.',
       'Made this bench from cheap lumber and scraps from around the shop. It\'s finished in yellow linseed oil paint and chair feet pads.',
@@ -444,7 +444,7 @@ export const pieces: Piece[] = [
     featured: true,
     inPortfolio: true,
     summary:
-      'A low green armchair with a plank seat, curved arms, and a spindle back.',
+      'Outdoor chair in Amsterdam green, built in a day from leftover scrap.',
     description: [
       'This was another quick and dirty outside chair build. White oak legs, poplar arms and backrests, red oak dowels, and a Douglas fir seat. The color is Amsterdam green linseed oil paint.',
       'It turns out making an Irish stick chair is a great use for leftover scrap. I banged this out in one 12 hour day, not counting the paint. One leg got tapered too much and it\'s a little rough here and there, but I\'m overall happy with it given the turnaround.',
@@ -536,7 +536,7 @@ export const pieces: Piece[] = [
     featured: true,
     inPortfolio: true,
     summary:
-      'A cherry wall shelf with four shelves, curved sides, and a peg rail.',
+      'Cherry wall shelf hung with a French cleat.',
     description: [
       'This is a Shaker shelf based on the one from Philadelphia Furniture Workshop. I got to learn how to do dados on this project and wrapped it up pretty quickly. It is hung with a French cleat.',
     ],
@@ -645,9 +645,9 @@ export const pieces: Piece[] = [
     featured: true,
     inPortfolio: true,
     summary:
-      'A low armchair with a continuous arm bow, splayed legs, and a back carved with vines and flowers.',
+      'Elm armchair inspired by LOTR, with a carved backsplat.',
     description: [
-      'This is a version of the LOTR hobbit chair tweaked for comfort. The plans are from Lost Art Press and wood and back splat carving inspiration from Alexander Brothers and Shea Elliott Alexander.',
+      'This is a version of the LOTR hobbit chair tweaked for comfort. The plans are from Lost Art Press and wood and backsplat carving inspiration from Alexander Brothers and Shea Elliott Alexander.',
       'This is the most effort I have put into a chair thus far. The legs are a little thick and I wasn\'t initially in love with the sap wood on the arm (lighter area) but it came together to be one of the more beautiful things that I\'ve made. I often rush projects once I get to 80% completion and this was the one instance I was able to slow down and really push myself.',
     ],
     images: [
@@ -684,7 +684,7 @@ export const pieces: Piece[] = [
       },
       {
         src: hobbitCarving,
-        alt: 'Back splat on the bench mid-carving, with gouges and a mallet beside it',
+        alt: 'Backsplat on the bench mid-carving, with gouges and a mallet beside it',
         category: 'process',
       },
       {
@@ -734,7 +734,7 @@ export const pieces: Piece[] = [
       },
       {
         src: hobbitSplat,
-        alt: 'Lower back splat set on the seat during a dry fit',
+        alt: 'Lower backsplat set on the seat during a dry fit',
         category: 'process',
       },
       {
@@ -755,7 +755,7 @@ export const pieces: Piece[] = [
     featured: true,
     inPortfolio: true,
     summary:
-      'An elm armchair with a plank seat, curved arms, and a low crest.',
+      'My first "real" chair, in American elm.',
     description: [
       'This is an American Irish chair that I finished last year. It\'s American elm with a soft wax finish. This specific design is from Fine Woodworking issue #311.',
       'This was my first "real" chair and I got to learn a lot while making it. It\'s rough and was a little rushed. The uneven backstick tenons caused the backrest to be an inch higher than it should be but I\'m otherwise happy with it.',
@@ -855,7 +855,7 @@ export const pieces: Piece[] = [
     finish: 'Soft wax',
     featured: true,
     inPortfolio: true,
-    summary: 'A three-legged elm stool with a round seat and a single stretcher.',
+    summary: 'Red elm hearth stool, from Alexander Brothers plans.',
     description: [
       'An Alexander hearth stool in red elm, with plans from Alexander Brothers.',
       'Finished with soft wax.',
@@ -946,7 +946,7 @@ export const pieces: Piece[] = [
     finish: 'Leaf green linseed oil paint',
     featured: true,
     inPortfolio: true,
-    summary: 'A green spindle armchair, the first chair from the shop.',
+    summary: 'The first chair I made. Painted leaf green, and still one of the more comfortable ones.',
     description: [
       'This was the first chair I made back in October 2025. Its stance is a little wide due to accidentally using 29° and not 16° when drilling the legs. The plywood armbow is a little scuffed as well but it is surprisingly still one of the more comfortable chairs I have made.',
       'The patterns are from Lost Art Press.',
@@ -1003,7 +1003,7 @@ export const pieces: Piece[] = [
     finish: 'Osmo Polyx-Oil',
     featured: true,
     inPortfolio: true,
-    summary: 'A four-legged bench with a thick plank seat.',
+    summary: 'Cherry and ash bench, made at Philadelphia Furniture Workshop.',
     description: [
       'A hearth bench in cherry and ash, made at Philadelphia Furniture Workshop.',
       'Finished in Osmo Polyx-Oil.',
@@ -1064,7 +1064,7 @@ export const pieces: Piece[] = [
     finish: 'Osmo Polyx-Oil',
     featured: true,
     inPortfolio: true,
-    summary: 'A four-legged stool with a woven tape seat.',
+    summary: 'Cherry stool with a woven tape seat, made at Philadelphia Furniture Workshop.',
     description: [
       'A Shaker tape stool in cherry, made at Philadelphia Furniture Workshop.',
       'Finished in Osmo Polyx-Oil.',
