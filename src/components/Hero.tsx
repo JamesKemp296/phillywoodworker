@@ -36,7 +36,7 @@ export function Hero() {
             {site.tagline}
           </h1>
           <p className="mt-6 max-w-md text-lg leading-relaxed text-sage-light/80">
-            A one-person shop in a South Philly basement, specializing in chairmaking.
+            A small shop in my South Philly basement, specializing in chairmaking.
           </p>
         </div>
 

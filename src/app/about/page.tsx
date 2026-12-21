@@ -9,7 +9,7 @@ const portraitAlt =
 
 export const metadata = pageMetadata({
   title: "About",
-  description: `${site.name} is a one-person furniture shop in ${site.location}, building chairs, tables, and casework by hand.`,
+  description: `${site.name} is a furniture shop run by one person in ${site.location}, building chairs, tables, and casework by hand.`,
   path: "/about",
   image: { src: portrait, alt: portraitAlt },
 });
@@ -37,15 +37,24 @@ export default function AboutPage() {
 
         <div className="mt-8 space-y-5 text-lg leading-relaxed text-ink/90">
           <p>
-            I&apos;m a chair and furniture maker working out of a basement shop in South
-            Philadelphia. My day job is software engineering, but the rest of the time I build
-            chairs, tables, and bookcases with hand tools and traditional joinery.
+            I&apos;m James Kemp, a chair and furniture maker working out of a basement shop in
+            South Philadelphia. My day job is software engineering, but I spend the rest of the
+            time building chairs, benches, shelves, and other miscellaneous projects with hand
+            tools and traditional joinery.
           </p>
           <p>
-            I got my start at Philadelphia Furniture Workshop in Germantown in 2025. I built my
-            first stool there and immediately became hooked. Chris Schwarz of Lost Art Press is a
-            huge inspiration, and most of my chair designs start from his work as I build my own
-            style.
+            I got my start at{" "}
+            <a
+              href="https://www.philadelphiafurnitureworkshop.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline decoration-clay/40 underline-offset-4 transition-colors hover:text-clay"
+            >
+              Philadelphia Furniture Workshop
+            </a>{" "}
+            in Germantown in 2025. I built my first stool there and immediately became hooked on
+            woodworking. Another pivotal inspiration in my journey is Chris Schwarz of Lost Art
+            Press. Most of my chair designs start from his work as I build my own style.
           </p>
           <p>
             Every piece here was handmade by me. If you&apos;re interested in a commission or just
