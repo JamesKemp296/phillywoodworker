@@ -4,7 +4,7 @@ import { portfolioPieces } from "@/content/pieces";
 import { pageMetadata } from "@/lib/metadata";
 
 const intro =
-  "Finished pieces from the shop: chairs, tables, and casework";
+  "Chairs, stools, casework, and small pieces, all made in the shop";
 
 export const metadata = pageMetadata({
   title: "Portfolio",

@@ -92,9 +92,12 @@ async function PieceContent({
           {next.slug !== piece.slug && (
             <Link
               href={`/portfolio/${next.slug}`}
-              className="mt-12 inline-block text-sm text-muted transition-colors hover:text-clay"
+              className="group mt-12 flex items-baseline justify-between gap-4 border-t border-line pt-4"
             >
-              Next: {next.title} <span aria-hidden="true">→</span>
+              <span className="shrink-0 font-mono text-xs text-muted">Next:</span>
+              <span className="text-right font-display text-xl font-medium transition-colors group-hover:text-clay">
+                {next.title} <span aria-hidden="true">→</span>
+              </span>
             </Link>
           )}
         </div>

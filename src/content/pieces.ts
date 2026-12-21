@@ -1,5 +1,25 @@
 import type { StaticImageData } from 'next/image'
 
+import pillOpen from '@/assets/pieces/pill-organizer/919A2AF8-3D6E-43E1-9810-2B6A610DDBFB_1_105_c.jpeg'
+import pillLid from '@/assets/pieces/pill-organizer/1CC13345-10FB-49B4-A70A-B77FC8E54CF1_1_201_a.jpeg'
+import pillSlots from '@/assets/pieces/pill-organizer/2A698B2B-F689-414D-BAF1-8B72961D2C9D_1_105_c.jpeg'
+import pillSide from '@/assets/pieces/pill-organizer/A8BD2228-514D-45FA-8EBA-9E5386E8E3E1_1_105_c.jpeg'
+import pillEnd from '@/assets/pieces/pill-organizer/3EA669F4-C674-4C2A-BF31-48D310C6263B_1_105_c.jpeg'
+import boxClosed from '@/assets/pieces/cherry-dovetail-box-and-spoon/37BDC37B-FEBA-49F6-BED4-E95B3DF51EEA_1_105_c.jpeg'
+import boxOpen from '@/assets/pieces/cherry-dovetail-box-and-spoon/005AB21F-A52F-41F5-88CD-425F2DC00529_1_102_a.jpeg'
+import boxHeld from '@/assets/pieces/cherry-dovetail-box-and-spoon/F9A552B4-C081-442C-AB7D-0744BA7AD752_1_105_c.jpeg'
+import boxBack from '@/assets/pieces/cherry-dovetail-box-and-spoon/1E6D666E-A02C-44CC-ABBC-F07C3B7AE6E1_1_105_c.jpeg'
+import boxParts from '@/assets/pieces/cherry-dovetail-box-and-spoon/E5A7FD79-7CF2-41C5-B0D3-769C6187AB32_1_105_c.jpeg'
+import boxLayout from '@/assets/pieces/cherry-dovetail-box-and-spoon/6DBC066C-0BB3-430D-838A-27386037A98A_1_105_c.jpeg'
+import boxCut from '@/assets/pieces/cherry-dovetail-box-and-spoon/766AF5F2-3E4A-4540-AEF0-DE3F55976B49_1_105_c.jpeg'
+import boxSawing from '@/assets/pieces/cherry-dovetail-box-and-spoon/B28EEDAD-56A8-48F8-A4C0-CEC9F5B5D87F_1_105_c.jpeg'
+import boxGlue from '@/assets/pieces/cherry-dovetail-box-and-spoon/E250E67D-5E49-4166-BA96-76ECD468EDAE_1_105_c.jpeg'
+import boxAssembled from '@/assets/pieces/cherry-dovetail-box-and-spoon/A519F23D-166E-4EBA-90EB-B8D58BAA1732_1_105_c.jpeg'
+import boxBlowout from '@/assets/pieces/cherry-dovetail-box-and-spoon/A49D5B2E-C94E-44CA-AC21-5F82501C4000_1_105_c.jpeg'
+import boxPatch from '@/assets/pieces/cherry-dovetail-box-and-spoon/29DE2809-9F90-43CF-AE17-8F4A6C278AB8_1_105_c.jpeg'
+import boxPlane from '@/assets/pieces/cherry-dovetail-box-and-spoon/09589C16-61AB-4AFF-86AA-EA5374429501_1_105_c.jpeg'
+import boxPatchClose from '@/assets/pieces/cherry-dovetail-box-and-spoon/A376A0F1-E0C6-4802-AE87-B1C9A4B01BF6_1_105_c.jpeg'
+import boxHinge from '@/assets/pieces/cherry-dovetail-box-and-spoon/5DFDDA46-20F2-45B0-A42E-4A8A282368F9_1_105_c.jpeg'
 import tableHallway from '@/assets/pieces/cherry-shaker-side-table/D317F004-C439-48A1-93E6-8CA4DE17505E_1_105_c.jpeg'
 import tableFront from '@/assets/pieces/cherry-shaker-side-table/960E833E-E392-44BD-94A9-B680851A0521_1_105_c.jpeg'
 import tableDrawer from '@/assets/pieces/cherry-shaker-side-table/6FF792D8-343F-4527-B045-1A7F49393819_1_105_c.jpeg'
@@ -161,6 +181,7 @@ export const categories = {
   chairs: 'Chairs',
   benches: 'Benches & Stools',
   casework: 'Casework',
+  smalls: 'Smalls',
   process: 'Shop & Process',
 } as const
 
@@ -194,7 +215,170 @@ export function pieceDate(piece: Pick<Piece, 'month' | 'year'>) {
   return [piece.month, piece.year].filter(Boolean).join(' ')
 }
 
+const monthIndex: Record<string, number> = {
+  January: 0,
+  February: 1,
+  March: 2,
+  April: 3,
+  May: 4,
+  June: 5,
+  July: 6,
+  August: 7,
+  September: 8,
+  October: 9,
+  November: 10,
+  December: 11,
+}
+
+function pieceTime(piece: Pick<Piece, 'month' | 'year'>) {
+  return (piece.year ?? 0) * 12 + (monthIndex[piece.month ?? ''] ?? 0)
+}
+
+/** Portfolio order for pinned pieces. Edit this list to change what stays on top. */
+export const pinnedSlugs = [
+  'hobbit-chair',
+  'frankenstein-bench',
+  'irish-peasant-chair',
+  'shaker-shelf',
+  'cherry-shaker-side-table',
+  'shaker-tape-stool',
+] as const
+
+export function isPinned(slug: string) {
+  return (pinnedSlugs as readonly string[]).includes(slug)
+}
+
 export const pieces: Piece[] = [
+  {
+    slug: 'pill-organizer',
+    title: 'Pill organizer',
+    category: 'smalls',
+    year: 2026,
+    month: 'December',
+    wood: 'Walnut',
+    finish: 'Soft wax',
+    dimensions: '4" L × 1" W',
+    featured: true,
+    inPortfolio: true,
+    summary:
+      'I made this pill organizer by carving slots into a block of walnut. I smoothed it with a block plane and sandpaper, then carved the lid for a tactile texture. The lid is held on with four 1/8" neodymium magnets. I originally considered hinges and the holes are still visible in the final piece. It is a little scuffed, but I think that is charming.',
+    description: [
+      'I made this pill organizer by carving slots into a block of walnut. I smoothed it with a block plane and sandpaper, then carved the lid for a tactile texture.',
+      'The lid is held on with four 1/8" neodymium magnets. It is a little scuffed, but I think that is charming.',
+    ],
+    images: [
+      {
+        src: pillOpen,
+        alt: 'Open walnut pill organizer held in one hand, with a carved lid and seven slots',
+      },
+      {
+        src: pillLid,
+        alt: 'The closed organizer held up, showing the carved texture on the lid',
+      },
+      {
+        src: pillSlots,
+        alt: 'The open base with seven carved slots and four small magnets',
+      },
+      {
+        src: pillSide,
+        alt: 'The closed organizer from the side, with a small lift notch in the lid',
+      },
+      {
+        src: pillEnd,
+        alt: 'The end of the closed organizer, showing the lid seam',
+      },
+    ],
+  },
+  {
+    slug: 'cherry-dovetail-box-and-spoon',
+    title: 'Cherry dovetailed box & carved spoon',
+    category: 'smalls',
+    year: 2026,
+    month: 'February',
+    wood: 'Cherry, basswood',
+    finish: 'Soft wax',
+    dimensions: '7" L × 5" W × 4" H',
+    featured: true,
+    inPortfolio: true,
+    summary: 'Simple dovetailed box and spoon. Both firsts.',
+    description: [
+      'The first box and dovetails I\'ve ever made. This was also my first time doing hinges. I blew out the back, so I had to patch in a piece. I think it was fairly successful.',
+      'The spoon is also my first time carving a piece.',
+    ],
+    images: [
+      {
+        src: boxClosed,
+        alt: 'Closed cherry box on a windowsill, with a carved basswood spoon on the lid',
+      },
+      {
+        src: boxOpen,
+        alt: 'The box open on the windowsill, lid up, with the spoon leaning against the side',
+      },
+      {
+        src: boxHeld,
+        alt: 'The open box held in one hand, dovetails showing at the corners',
+      },
+      {
+        src: boxBack,
+        alt: 'The back of the box, with dovetails at both corners',
+      },
+      {
+        src: boxParts,
+        alt: 'Box sides and lid stacked on the bench, marked with triangle layout marks',
+        category: 'process',
+      },
+      {
+        src: boxLayout,
+        alt: 'Dovetails laid out on the end of a cherry board',
+        category: 'process',
+      },
+      {
+        src: boxCut,
+        alt: 'The four box sides with tails and pins cut, standing on the bench',
+        category: 'process',
+      },
+      {
+        src: boxSawing,
+        alt: 'Sawing dovetails, with the board held in the vise',
+        category: 'process',
+      },
+      {
+        src: boxGlue,
+        alt: 'The box glued up in bar clamps on the bench',
+        category: 'process',
+      },
+      {
+        src: boxAssembled,
+        alt: 'The box assembled and still unfinished, sitting on the bench',
+        category: 'process',
+      },
+      {
+        src: boxBlowout,
+        alt: 'The back of the box blown out where a hinge mortise was cut',
+        category: 'process',
+      },
+      {
+        src: boxPatch,
+        alt: 'A patch piece fitted into the blown-out hinge mortise',
+        category: 'process',
+      },
+      {
+        src: boxPlane,
+        alt: 'A router plane sitting on the box after the hinge mortises were cut',
+        category: 'process',
+      },
+      {
+        src: boxPatchClose,
+        alt: 'Close view of the patched corner, with a pencil line across the repair',
+        category: 'process',
+      },
+      {
+        src: boxHinge,
+        alt: 'A brass hinge set in the back of the box, with a chisel resting inside',
+        category: 'process',
+      },
+    ],
+  },
   {
     slug: 'cherry-shaker-side-table',
     title: 'Cherry Shaker side table',
@@ -863,7 +1047,7 @@ export const pieces: Piece[] = [
     images: [
       {
         src: stoolFront,
-        alt: 'Three-legged hearth stool on the bench, with a round seat and one stretcher',
+        alt: 'Hearth stool on the bench, with a round seat and three splayed legs',
       },
       {
         src: stoolWedge,
@@ -1137,29 +1321,21 @@ export const pieces: Piece[] = [
   },
 ]
 
-const portfolioOrder = [
-  'hobbit-chair',
-  'frankenstein-bench',
-  'irish-peasant-chair',
-  'shaker-shelf',
-  'cherry-shaker-side-table',
-  'shaker-tape-stool',
-  'irish-american-chair',
-  'hearth-stool',
-]
-
 export const portfolioPieces = pieces
   .filter((piece) => piece.inPortfolio)
   .slice()
   .sort((a, b) => {
-    const rank = (slug: string) => {
-      const index = portfolioOrder.indexOf(slug)
-      return index === -1 ? portfolioOrder.length : index
-    }
-    return rank(a.slug) - rank(b.slug)
+    const pinA = (pinnedSlugs as readonly string[]).indexOf(a.slug)
+    const pinB = (pinnedSlugs as readonly string[]).indexOf(b.slug)
+    const aPinned = pinA !== -1
+    const bPinned = pinB !== -1
+    if (aPinned && bPinned) return pinA - pinB
+    if (aPinned) return -1
+    if (bPinned) return 1
+    return pieceTime(b) - pieceTime(a)
   })
 
-export const featuredPieces = pieces.filter((piece) => piece.inPortfolio && piece.featured)
+export const featuredPieces = portfolioPieces.filter((piece) => piece.featured)
 
 export function getPiece(slug: string) {
   return portfolioPieces.find((piece) => piece.slug === slug)
