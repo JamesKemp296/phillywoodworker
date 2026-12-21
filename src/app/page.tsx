@@ -29,7 +29,7 @@ export default function HomePage() {
 
       <section className="mx-auto max-w-7xl px-6 pb-24 lg:px-10">
         <div className="flex items-end justify-between gap-6 pb-3">
-          <h2 className="font-display text-3xl font-medium tracking-tight">Recent work</h2>
+          <h2 className="font-display text-3xl font-medium tracking-tight">Portfolio</h2>
           <Link
             href="/portfolio"
             className="font-mono text-xs text-muted transition-colors hover:text-clay"

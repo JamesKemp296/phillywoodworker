@@ -45,7 +45,7 @@ export function Hero() {
             href="/portfolio"
             className="inline-block rounded bg-clay px-6 py-3 text-sm font-medium text-paper transition-colors hover:bg-ochre hover:text-ink"
           >
-            See the work
+            See my work
           </Link>
           <Link
             href="/about"

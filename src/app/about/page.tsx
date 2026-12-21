@@ -53,8 +53,8 @@ export default function AboutPage() {
               Philadelphia Furniture Workshop
             </a>{" "}
             in Germantown in 2025. I built my first stool there and immediately became hooked on
-            woodworking. Another pivotal inspiration in my journey is Chris Schwarz of Lost Art
-            Press. Most of my chair designs start from his work as I build my own style.
+            woodworking. Another pivotal influence in my journey is Chris Schwarz of Lost Art
+            Press. Most of my chair designs are inspired by his work as I build my own style.
           </p>
           <p>
             Every piece here was handmade by me. If you&apos;re interested in a commission or just
