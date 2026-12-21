@@ -159,7 +159,7 @@ import tapeUnderside from '@/assets/pieces/shaker-tape-stool/007E8455-B24A-4CA7-
 
 export const categories = {
   chairs: 'Chairs',
-  tables: 'Tables & Benches',
+  benches: 'Benches & Stools',
   casework: 'Casework',
   process: 'Shop & Process',
 } as const
@@ -198,7 +198,7 @@ export const pieces: Piece[] = [
   {
     slug: 'cherry-shaker-side-table',
     title: 'Cherry Shaker side table',
-    category: 'tables',
+    category: 'casework',
     year: 2026,
     month: 'November',
     wood: 'Cherry',
@@ -313,7 +313,7 @@ export const pieces: Piece[] = [
   {
     slug: 'frankenstein-bench',
     title: 'Frankenstein bench',
-    category: 'tables',
+    category: 'benches',
     year: 2026,
     month: 'November',
     wood: 'Douglas fir, white oak, red oak, cherry',
@@ -848,7 +848,7 @@ export const pieces: Piece[] = [
   {
     slug: 'hearth-stool',
     title: 'Hearth stool',
-    category: 'chairs',
+    category: 'benches',
     year: 2025,
     month: 'November',
     wood: 'Red elm',
@@ -996,7 +996,7 @@ export const pieces: Piece[] = [
   {
     slug: 'hearth-bench',
     title: 'Hearth bench',
-    category: 'tables',
+    category: 'benches',
     year: 2025,
     month: 'July',
     wood: 'Cherry, ash',
@@ -1057,7 +1057,7 @@ export const pieces: Piece[] = [
   {
     slug: 'shaker-tape-stool',
     title: 'Shaker tape stool',
-    category: 'chairs',
+    category: 'benches',
     year: 2025,
     month: 'May',
     wood: 'Cherry',
@@ -1139,10 +1139,10 @@ export const pieces: Piece[] = [
 
 const portfolioOrder = [
   'hobbit-chair',
-  'cherry-shaker-side-table',
+  'frankenstein-bench',
   'irish-peasant-chair',
   'shaker-shelf',
-  'frankenstein-bench',
+  'cherry-shaker-side-table',
   'shaker-tape-stool',
   'irish-american-chair',
   'hearth-stool',

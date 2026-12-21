@@ -12,8 +12,7 @@ export default function HomePage() {
       <section className="mx-auto max-w-3xl px-6 py-20 text-center sm:py-28">
         <p className="text-xs font-medium uppercase tracking-[0.2em] text-wood">{site.location}</p>
         <p className="mt-5 text-2xl leading-relaxed text-ink sm:text-3xl sm:leading-relaxed">
-          Chairs, shelves, and casework built with hand tools, traditional joinery, and natural
-          finishes.
+          Chairs, benches, shelves, and other furniture, built with hand tools and traditional joinery.
         </p>
       </section>
 
