@@ -1,13 +1,19 @@
+import { readFile } from "node:fs/promises";
+import { join } from "node:path";
 import { ImageResponse } from "next/og";
 
 export const size = {
-  width: 64,
-  height: 64,
+  width: 256,
+  height: 256,
 };
 
 export const contentType = "image/png";
 
-export default function Icon() {
+const frauncesSemiBold = await readFile(
+  join(process.cwd(), "src/assets/fonts/Fraunces-SemiBold.ttf"),
+);
+
+export default async function Icon() {
   return new ImageResponse(
     (
       <div
@@ -18,16 +24,27 @@ export default function Icon() {
           alignItems: "center",
           justifyContent: "center",
           background: "#2e3d2b",
-          borderBottom: "8px solid #c48d3f",
+          borderRadius: 37,
           color: "#f3eee3",
-          fontSize: 30,
+          fontFamily: "Fraunces",
+          fontSize: 128,
           fontWeight: 600,
-          letterSpacing: "-0.06em",
+          letterSpacing: "-0.036em",
         }}
       >
         PW
       </div>
     ),
-    { ...size },
+    {
+      ...size,
+      fonts: [
+        {
+          name: "Fraunces",
+          data: frauncesSemiBold,
+          style: "normal",
+          weight: 600,
+        },
+      ],
+    },
   );
 }
