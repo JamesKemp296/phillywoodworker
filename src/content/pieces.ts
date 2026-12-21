@@ -5,6 +5,12 @@ import pillLid from '@/assets/pieces/pill-organizer/1CC13345-10FB-49B4-A70A-B77F
 import pillSlots from '@/assets/pieces/pill-organizer/2A698B2B-F689-414D-BAF1-8B72961D2C9D_1_105_c.jpeg'
 import pillSide from '@/assets/pieces/pill-organizer/A8BD2228-514D-45FA-8EBA-9E5386E8E3E1_1_105_c.jpeg'
 import pillEnd from '@/assets/pieces/pill-organizer/3EA669F4-C674-4C2A-BF31-48D310C6263B_1_105_c.jpeg'
+import mahjongSet from '@/assets/pieces/mahjong-pushers/CEEDCEED-A7C1-4395-A5AE-6E45B0C91D06_1_105_c.jpeg'
+import mahjongRacks from '@/assets/pieces/mahjong-pushers/41F1B399-D671-49D3-AD21-F2D08C02E037_1_105_c.jpeg'
+import mahjongMagnets from '@/assets/pieces/mahjong-pushers/9197BA71-2724-448C-A45F-48A928099AF9_1_105_c.jpeg'
+import mahjongHeld from '@/assets/pieces/mahjong-pushers/A90EDBD4-763F-43D5-9602-E11B7AE0F3EC_1_105_c.jpeg'
+import mahjongPlaning from '@/assets/pieces/mahjong-pushers/13F05DA6-A757-4C47-96A4-C36AF2ECC945_1_105_c.jpeg'
+import mahjongLayout from '@/assets/pieces/mahjong-pushers/34418C1B-BB4D-4520-91F4-385F8C75B7EB_1_105_c.jpeg'
 import boxClosed from '@/assets/pieces/cherry-dovetail-box-and-spoon/37BDC37B-FEBA-49F6-BED4-E95B3DF51EEA_1_105_c.jpeg'
 import boxOpen from '@/assets/pieces/cherry-dovetail-box-and-spoon/005AB21F-A52F-41F5-88CD-425F2DC00529_1_102_a.jpeg'
 import boxHeld from '@/assets/pieces/cherry-dovetail-box-and-spoon/F9A552B4-C081-442C-AB7D-0744BA7AD752_1_105_c.jpeg'
@@ -264,7 +270,7 @@ export const pieces: Piece[] = [
       'I made this pill organizer by carving slots into a block of walnut. I smoothed it with a block plane and sandpaper, then carved the lid for a tactile texture. The lid is held on with four 1/8" neodymium magnets. I originally considered hinges and the holes are still visible in the final piece. It is a little scuffed, but I think that is charming.',
     description: [
       'I made this pill organizer by carving slots into a block of walnut. I smoothed it with a block plane and sandpaper, then carved the lid for a tactile texture.',
-      'The lid is held on with four 1/8" neodymium magnets. It is a little scuffed, but I think that is charming.',
+      'The lid is held on with four 1/8" neodymium magnets. I originally considered hinges and the holes are still visible in the final piece. It is a little scuffed, but I think that is charming.',
     ],
     images: [
       {
@@ -286,6 +292,50 @@ export const pieces: Piece[] = [
       {
         src: pillEnd,
         alt: 'The end of the closed organizer, showing the lid seam',
+      },
+    ],
+  },
+  {
+    slug: 'mahjong-pushers',
+    title: 'Mahjong pushers',
+    category: 'smalls',
+    year: 2026,
+    month: 'May',
+    wood: 'Cherry',
+    finish: 'Soft wax',
+    featured: true,
+    inPortfolio: true,
+    summary: 'Cherry Mahjong rack set with pushers.',
+    description: [
+      'A simple attempt at making Mahjong pushers with magnets. They are a bit on the longer side and will need to be shortened.',
+    ],
+    images: [
+      {
+        src: mahjongSet,
+        alt: 'Two cherry Mahjong racks on the bench, with tiles standing in the grooves',
+      },
+      {
+        src: mahjongRacks,
+        alt: 'The racks on the bench, one holding tiles and a long cherry pusher lying beside them',
+      },
+      {
+        src: mahjongMagnets,
+        alt: 'Close view of the rack ends, with round magnets set into the cherry',
+      },
+      {
+        src: mahjongHeld,
+        alt: 'An unfinished cherry rack held up to the window, showing the beveled groove',
+        category: 'process',
+      },
+      {
+        src: mahjongPlaning,
+        alt: 'A cherry blank clamped on the bench, with a smoothing plane and shavings',
+        category: 'process',
+      },
+      {
+        src: mahjongLayout,
+        alt: 'A small cherry block with pencil layout marks, next to a hand plane',
+        category: 'process',
       },
     ],
   },
