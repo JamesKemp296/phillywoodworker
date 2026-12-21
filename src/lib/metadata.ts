@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import type { StaticImageData } from "next/image";
-import hero from "@/assets/pieces/irish-peasant-chair/finished-with-bench.jpeg";
+import ogDefault from "@/assets/og-default.jpg";
 import { site } from "@/content/site";
 
 type PageMetadataInput = {
@@ -15,7 +15,7 @@ export function pageMetadata({
   description = site.description,
   path,
   image = {
-    src: hero,
+    src: ogDefault,
     alt: "A green Irish peasant chair beside a yellow spindle bench against a brick wall",
   },
 }: PageMetadataInput): Metadata {
