@@ -6,6 +6,7 @@ import Lightbox from "yet-another-react-lightbox";
 import Captions from "yet-another-react-lightbox/plugins/captions";
 import "yet-another-react-lightbox/styles.css";
 import "yet-another-react-lightbox/plugins/captions.css";
+import { RulerRule } from "@/components/RulerRule";
 import type { PieceImage } from "@/content/pieces";
 import { toLightboxSlide } from "@/lib/lightbox";
 
@@ -18,16 +19,17 @@ export function PieceGallery({ images, title }: { images: PieceImage[]; title: s
 
   return (
     <section className="mt-20" aria-labelledby="piece-photos">
-      <h2 id="piece-photos" className="border-b border-line pb-4 text-2xl font-semibold tracking-tight">
+      <h2 id="piece-photos" className="pb-3 font-display text-3xl font-medium tracking-tight">
         Photos
       </h2>
+      <RulerRule />
       <ul className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {images.map((image, i) => (
           <li key={image.src.src}>
             <button
               type="button"
               onClick={() => setIndex(i)}
-              className="group block w-full cursor-zoom-in overflow-hidden bg-line"
+              className="group block w-full cursor-zoom-in overflow-hidden bg-sage-light"
             >
               <Image
                 src={image.src}

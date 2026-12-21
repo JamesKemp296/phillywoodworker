@@ -25,7 +25,7 @@ export function NavLinks() {
 export function NavLink({
   item,
   active,
-  className = "",
+  className = "text-sm",
 }: {
   item: NavItem;
   active: boolean;
@@ -36,7 +36,7 @@ export function NavLink({
       <span
         aria-disabled="true"
         title="Coming soon"
-        className={`cursor-not-allowed text-sm tracking-wide text-muted/50 ${className}`}
+        className={`cursor-not-allowed text-muted/50 ${className}`}
       >
         {item.label}
       </span>
@@ -47,8 +47,8 @@ export function NavLink({
     <Link
       href={item.href}
       aria-current={active ? "page" : undefined}
-      className={`text-sm tracking-wide underline-offset-8 transition-colors hover:text-wood ${
-        active ? "text-ink underline decoration-wood decoration-2" : "text-muted"
+      className={`underline-offset-8 transition-colors hover:text-clay ${
+        active ? "text-ink underline decoration-clay decoration-2" : "text-muted"
       } ${className}`}
     >
       {item.label}

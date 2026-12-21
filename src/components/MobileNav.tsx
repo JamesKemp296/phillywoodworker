@@ -33,14 +33,14 @@ export function MobileNav() {
       {open && (
         <ul
           id="mobile-nav"
-          className="absolute inset-x-0 top-full border-b border-line bg-paper px-6 pb-6 pt-2"
+          className="absolute inset-x-0 top-full border-b-4 border-forest bg-paper px-6 pb-6 pt-2"
         >
           {site.nav.map((item) => (
             <li key={item.label} className="border-b border-line last:border-0">
               <NavLink
                 item={item}
                 active={isActive(pathname, item.href)}
-                className="block py-4 text-base"
+                className="block py-4 font-display text-2xl"
               />
             </li>
           ))}

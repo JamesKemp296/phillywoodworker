@@ -1,12 +1,26 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-paper: #faf8f5;
-  --color-ink: #1c1917;
-  --color-muted: #78716c;
-  --color-line: #e7e2db;
-  --color-wood: #66683f;
-  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --color-paper: #f3eee3;
+  --color-ink: #1d2419;
+  --color-muted: #66695a;
+  --color-line: #d8d1bf;
+  --color-forest: #2e3d2b;
+  --color-forest-deep: #1e281c;
+  --color-sage: #a7b296;
+  --color-sage-light: #dfe3d2;
+  --color-clay: #9e5330;
+  --color-ochre: #c48d3f;
+  --font-sans: var(--font-instrument), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-fraunces), ui-serif, Georgia, serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --yarl__color_backdrop: rgb(30 40 28 / 0.97);
+  --yarl__slide_captions_container_background: rgb(30 40 28 / 0.7);
+  --yarl__slide_title_color: #f3eee3;
+  --yarl__slide_description_color: #dfe3d2;
 }
 
 html {
@@ -14,7 +28,30 @@ html {
 }
 
 body {
-  background: var(--color-paper);
+  background-color: var(--color-paper);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.24 0 0 0 0 0.2 0 0 0 0 0.12 0 0 0 0.09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
   color: var(--color-ink);
 }
 
+@layer base {
+  .font-display {
+    font-variation-settings: "SOFT" 50;
+  }
+}
+
+.yarl__slide_title {
+  font-family: var(--font-display);
+}
+
+.yarl__slide_description {
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+}
+
+@utility ruler {
+  background-color: currentColor;
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='14'%3E%3Cpath d='M0 .5H80M.5 0v14M10.5 0v4M20.5 0v7M30.5 0v4M40.5 0v10M50.5 0v4M60.5 0v7M70.5 0v4' stroke='black'/%3E%3C/svg%3E");
+  mask-repeat: repeat-x;
+  mask-position: left top;
+  mask-size: 80px 14px;
+}

@@ -1,5 +1,6 @@
 import Image from "next/image";
 import portrait from "@/assets/portrait.jpg";
+import { CutList } from "@/components/CutList";
 import { site } from "@/content/site";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -16,7 +17,7 @@ export const metadata = pageMetadata({
 export default function AboutPage() {
   return (
     <section className="mx-auto grid max-w-7xl gap-12 px-6 pb-24 pt-16 sm:pt-20 lg:grid-cols-2 lg:gap-20 lg:px-10">
-      <div className="relative aspect-3/4 overflow-hidden bg-line lg:sticky lg:top-28 lg:self-start">
+      <div className="relative aspect-3/4 overflow-hidden bg-sage-light lg:sticky lg:top-28 lg:self-start">
         <Image
           src={portrait}
           alt={portraitAlt}
@@ -29,8 +30,10 @@ export default function AboutPage() {
       </div>
 
       <div>
-        <p className="text-xs font-medium uppercase tracking-[0.2em] text-wood">{site.location}</p>
-        <h1 className="mt-4 text-4xl font-semibold tracking-tight sm:text-5xl">About</h1>
+        <p className="font-mono text-xs text-clay">{site.location}</p>
+        <h1 className="mt-3 font-display text-5xl font-medium tracking-tight sm:text-6xl">
+          About me
+        </h1>
 
         <div className="mt-8 space-y-5 text-lg leading-relaxed text-ink/90">
           <p>
@@ -50,33 +53,35 @@ export default function AboutPage() {
           </p>
         </div>
 
-        <dl className="mt-10 divide-y divide-line border-y border-line text-sm">
-          <div className="flex justify-between gap-6 py-3">
-            <dt className="text-muted">Email</dt>
-            <dd>
-              <a href={`mailto:${site.email}`} className="text-ink transition-colors hover:text-wood">
-                {site.email}
-              </a>
-            </dd>
-          </div>
-          <div className="flex justify-between gap-6 py-3">
-            <dt className="text-muted">Instagram</dt>
-            <dd>
+        <CutList
+          title="Get in touch"
+          className="mt-10"
+          items={[
+            [
+              "Email",
               <a
+                key="email"
+                href={`mailto:${site.email}`}
+                className="underline decoration-clay/40 underline-offset-4 transition-colors hover:text-clay"
+              >
+                {site.email}
+              </a>,
+            ],
+            [
+              "Instagram",
+              <a
+                key="instagram"
                 href={site.instagram}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-ink transition-colors hover:text-wood"
+                className="underline decoration-clay/40 underline-offset-4 transition-colors hover:text-clay"
               >
                 {site.instagramHandle}
-              </a>
-            </dd>
-          </div>
-          <div className="flex justify-between gap-6 py-3">
-            <dt className="text-muted">Shop</dt>
-            <dd className="text-ink">{site.location}</dd>
-          </div>
-        </dl>
+              </a>,
+            ],
+            ["Shop", site.location],
+          ]}
+        />
       </div>
     </section>
   );

@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
+import { CutList } from "@/components/CutList";
 import { PieceGallery } from "@/components/PieceGallery";
 import { categories, getPiece, pieceDate, portfolioPieces } from "@/content/pieces";
 import { pageMetadata } from "@/lib/metadata";
@@ -29,7 +30,7 @@ export async function generateMetadata({
 export default function PiecePage({ params }: PageProps<"/portfolio/[slug]">) {
   return (
     <article className="mx-auto max-w-7xl px-6 pb-24 pt-10 lg:px-10">
-      <Link href="/portfolio" className="text-sm text-muted transition-colors hover:text-wood">
+      <Link href="/portfolio" className="font-mono text-xs text-muted transition-colors hover:text-clay">
         <span aria-hidden="true">←</span> Portfolio
       </Link>
 
@@ -75,17 +76,12 @@ async function PieceContent({
         </div>
 
         <div className="lg:sticky lg:top-28 lg:self-start">
-          <h1 className="text-3xl font-semibold tracking-tight sm:text-4xl">{piece.title}</h1>
+          <h1 className="font-display text-4xl font-medium leading-tight tracking-tight sm:text-5xl">
+            {piece.title}
+          </h1>
           <p className="mt-4 text-lg leading-relaxed text-muted">{piece.summary}</p>
 
-          <dl className="mt-8 divide-y divide-line border-y border-line text-sm">
-            {specs.map(([label, value]) => (
-              <div key={label} className="flex justify-between gap-6 py-3">
-                <dt className="text-muted">{label}</dt>
-                <dd className="text-right text-ink">{value}</dd>
-              </div>
-            ))}
-          </dl>
+          <CutList items={specs} className="mt-8" />
 
           <div className="mt-8 space-y-4 leading-relaxed text-ink/90">
             {piece.description.map((paragraph) => (
@@ -96,7 +92,7 @@ async function PieceContent({
           {next.slug !== piece.slug && (
             <Link
               href={`/portfolio/${next.slug}`}
-              className="mt-12 inline-block text-sm text-muted transition-colors hover:text-wood"
+              className="mt-12 inline-block text-sm text-muted transition-colors hover:text-clay"
             >
               Next: {next.title} <span aria-hidden="true">→</span>
             </Link>
@@ -115,11 +111,11 @@ function PieceFallback() {
       className="mt-8 grid gap-12 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)]"
       aria-hidden="true"
     >
-      <div className="aspect-3/4 animate-pulse bg-line" />
+      <div className="aspect-3/4 animate-pulse bg-sage-light" />
       <div className="space-y-4 pt-2">
-        <div className="h-10 w-2/3 animate-pulse bg-line" />
-        <div className="h-5 w-full animate-pulse bg-line" />
-        <div className="h-5 w-4/5 animate-pulse bg-line" />
+        <div className="h-10 w-2/3 animate-pulse bg-sage-light" />
+        <div className="h-5 w-full animate-pulse bg-sage-light" />
+        <div className="h-5 w-4/5 animate-pulse bg-sage-light" />
       </div>
     </div>
   );
