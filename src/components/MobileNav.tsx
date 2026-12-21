@@ -19,7 +19,7 @@ export function MobileNav() {
         aria-controls="mobile-nav"
         aria-label={open ? "Close menu" : "Open menu"}
         onClick={() => setOpenedOn(open ? null : pathname)}
-        className="-mr-2 flex h-10 w-10 items-center justify-center text-ink"
+        className="flex h-10 w-10 items-center justify-center rounded bg-sage-light text-forest transition-colors hover:bg-forest hover:text-paper"
       >
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
           {open ? (

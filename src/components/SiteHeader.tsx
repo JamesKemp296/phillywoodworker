@@ -16,7 +16,7 @@ export function SiteHeader() {
         >
           <span
             aria-hidden="true"
-            className="flex size-7 items-center justify-center bg-forest font-display text-sm text-paper transition-colors group-hover:bg-clay"
+            className="flex size-7 items-center justify-center rounded bg-forest font-display text-sm text-paper transition-colors group-hover:bg-clay"
           >
             PW
           </span>
